@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="code.css">
+</head>
+<body>
+    <div class="container" id="container">
+        <div class="form-container sign-up">
+            <form>
+                <h1>Create Account</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><ion-icon name="logo-google"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-github"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-facebook"></ion-icon></a>
+                </div>
+                <p>or register with</p>
+                <div class="input-icon">
+                    <label for="signup-name">Name</label>
+                    <span><ion-icon name="person-circle"></ion-icon></ion-icon></span>
+                    <input type="text" placeholder="Enter your name">
+                </div>
+                <div class="input-icon">
+                    <label for="signup-email">Email</label>
+                    <span><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" placeholder="Enter your email">
+                </div>
+                <div class="input-icon">
+                    <label for="signup-password">Password</label>
+                    <span><ion-icon name="lock-open"></ion-icon></span>
+                    <input type="password" placeholder="Enter your password">
+                </div>
+                <button>Sign Up</button>
+            </form>
+        </div>
+        <div class="form-container sign-in">
+            <form>
+                <h1>Sign In</h1>
+                <div class="social-icons">
+                    <a href="#" class="icon"><ion-icon name="logo-google"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-linkedin"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-github"></ion-icon></a>
+                    <a href="#" class="icon"><ion-icon name="logo-facebook"></ion-icon></a>
+                    </div>
+                    <p>or continue with</p>
+                    <div class="input-icon">
+                        <label for="signin-email">Email</label>
+                        <span><ion-icon name="mail"></ion-icon></span>
+                        <input type="email" placeholder="Enter your email">
+                    </div>
+                    <div class="input-icon">
+                        <label for="signin-password">Password</label>
+                        <span><ion-icon name="lock-open"></ion-icon></span>
+                        <input type="password" placeholder="Enter your password">
+                    </div>
+                    <div class="form-options">
+                        <div class="remember-me">
+                            <input type="checkbox" id="remember">
+                            <label for="remember">Remember me</label>
+                        </div>
+                        <a href="#" class="forgotpassword">Forgot Password?</a>
+                    </div>
+                    <button>Sign In</button>
+            </form>
+        </div>
+        <div class="toggle-container">
+            <div class="toggle">
+                <div class="toggle-panel toggle-left">
+                   <h1>Welcome Back!</h1> 
+                   <p>Already have an account?</p>
+                   <button class="hidden" id="login">Sign In</button>
+                </div>
+                <div class="toggle-panel toggle-right">
+                   <h1>Hello, Welcome!</h1> 
+                   <p>Don't have an account?</p>
+                   <button class="hidden" id="register">Sign Up</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="./script.js"></script>
+</body>
+</html>
